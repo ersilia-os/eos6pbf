@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos6pbf",
+  "slug": "selfies",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "Rule-based conversion of SMILES to SELFIES with the selfies package; nothing fitted.",
+      "evidence": "model/framework/code/main.py: selfies.encoder; selfies 2.2.0 encoder.py, grammar_rules.py, bond_constraints.py and constants.py are hard-coded rules and load no file; model/checkpoints holds only README.md",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and provenance.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
